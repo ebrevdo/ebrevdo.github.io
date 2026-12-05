@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Eugene Brevdo">
+  <title>Eugene Brevdo – Curriculum Vitae</title>
+  <link rel="canonical" href="https://ebrevdo.github.io/cv/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=block">
+  <style>
+    @page {
+      size: letter;
+      margin: 0.55in 0.6in 0.65in;
+      @bottom-left {
+        content: "Eugene Brevdo · CV · December 2026";
+        font: 7.5pt Roboto, "Helvetica Neue", Arial, sans-serif;
+        color: #777;
+      }
+      @bottom-right {
+        content: counter(page) " / " counter(pages);
+        font: 7.5pt Roboto, "Helvetica Neue", Arial, sans-serif;
+        color: #777;
+      }
+    }
+
+    :root {
+      --accent: #1565c0;
+      --text: #1d1d1f;
+      --muted: #5f6368;
+      --rule: #c9d3e0;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      font: 9.5pt/1.36 Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    body { margin: 0; }
+
+    a { color: inherit; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    p { margin: 0 0 0.35em; }
+    ul { margin: 0.2em 0 0.35em; padding-left: 1.15em; }
+    ul ul { margin: 0.1em 0; list-style-type: circle; }
+    li { margin: 0.1em 0; }
+    li > p { margin: 0; }
+
+    .muted { color: var(--muted); }
+    .nowrap { white-space: nowrap; }
+
+     
+    header { margin-bottom: 0.9em; }
+    h1 {
+      margin: 0 0 0.15em;
+      font: 700 22pt/1.1 Montserrat, "Helvetica Neue", Arial, sans-serif;
+      letter-spacing: 0.01em;
+    }
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      color: var(--muted);
+    }
+    .contact li { margin: 0; }
+    .contact li + li::before { content: "·"; margin: 0 0.55em; color: #aaa; }
+    .contact a { color: var(--accent); }
+
+    .intro p:first-child { margin-top: 0; }
+
+     
+    section { margin-top: 1.05em; }
+    h2 {
+      margin: 0 0 0.5em;
+      padding-bottom: 0.15em;
+      border-bottom: 1px solid var(--rule);
+      font: 700 9.5pt/1.2 Montserrat, "Helvetica Neue", Arial, sans-serif;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      break-after: avoid;
+    }
+
+    .entry { margin-bottom: 0.6em; break-inside: avoid; }
+    .entry:last-child { margin-bottom: 0; }
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1em;
+    }
+    .entry-title { font-weight: 700; }
+    .entry-when {
+      flex: none;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .entry-body { margin-top: 0.15em; }
+    .entry-body a, .intro a { color: var(--accent); }
+
+     
+    .projects { margin: 0; padding: 0; list-style: none; }
+    .projects li { margin: 0 0 0.3em; break-inside: avoid; }
+    .projects .name { font-weight: 700; }
+    .projects .url { color: var(--accent); font-size: 0.92em; }
+
+     
+    .pubs { margin: 0; padding-left: 1.9em; }
+    .pubs > li { margin: 0 0 0.42em; padding-left: 0.2em; break-inside: avoid; }
+    .pubs > li::marker { color: var(--muted); font-variant-numeric: tabular-nums; }
+    .pub-title { font-weight: 500; }
+    .pub-title a { color: var(--accent); }
+    .pub-authors .me { font-weight: 700; white-space: nowrap; }
+    .pub-links a { color: var(--accent); font-size: 0.92em; }
+    .pub-links a + a::before { content: "·"; margin: 0 0.4em; color: #aaa; }
+
+     
+    @media screen {
+      html { background: #e8eaed; }
+      body {
+        max-width: 8.5in;
+        margin: 1.5rem auto;
+        padding: 0.6in 0.65in;
+        background: #fff;
+        box-shadow: 0 1px 6px rgba(0, 0, 0, 0.2);
+      }
+      .download { float: right; margin-left: 1em; font-size: 0.92em; }
+      .download a { color: var(--accent); }
+    }
+    @media screen and (max-width: 8.5in) {
+      body { margin: 0; padding: 1.25rem; box-shadow: none; }
+      .entry-head { flex-wrap: wrap; gap: 0 1em; }
+    }
+    @media print {
+      .download { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="download"><a href="../ebrevdo_github_io.pdf">PDF</a></div>
+    <h1>Eugene Brevdo</h1>
+    <ul class="contact">
+      <li><a href="mailto:ebrevdo@gmail.com">ebrevdo@gmail.com</a></li>
+      <li><a href="https://ebrevdo.github.io/">ebrevdo.github.io</a></li>
+      <li><a href="https://scholar.google.com/citations?user=NvMCACEAAAAJ">Google Scholar</a></li>
+      <li><a href="https://github.com/ebrevdo">github.com/ebrevdo</a></li>
+      <li><a href="https://www.linkedin.com/in/eugene-brevdo-99a056a/">LinkedIn</a></li>
+    </ul>
+  </header>
+  <div class="intro">
+    <p>My research interests span many interconnected areas:</p>
+<ul>
+<li>Optimization under uncertainty/constraints and experimental design for
+e.g., software systems and biology.</li>
+<li>Optimization and alignment when solving long-horizon tasks with LLMs.</li>
+<li>Machine Learning applied to optimizing large software systems (databases, datacenter
+scheduling, caches, compilers), hardware design (e.g., [CGTX]PUs).</li>
+</ul>
+<p>I received my PhD in Electrical Engineering from Princeton University, where my advisers
+were <a href="https://ece.princeton.edu/people/peter-j-ramadge" target="_blank" rel="noopener">Peter Ramadge</a> and
+<a href="https://ece.duke.edu/faculty/ingrid-daubechies" target="_blank" rel="noopener">Ingrid Daubechies</a>.</p>
+
+  </div>
+  <section>
+    <h2>Experience</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <div>
+          <span class="entry-title">Member of Technical Staff</span>,
+          OpenAI<span class="muted"> · San Francisco</span>
+        </div>
+        <div class="entry-when">Mar 2024 – Aug 2026</div>
+      </div>
+      <div class="entry-body"><ul>
+<li>Post-training infrastructure for multimodal rendering and RLHF, enabling multimodal safety and user preference training for GPT-4o onward.</li>
+<li>Long-horizon coding-tool infrastructure (for task delegation &amp; multi-agent collaboration), enabling Codex RL training on multi-agent SWE tasks.</li>
+<li>Research and infrastructure for very-long-horizon chip design and optimization with LLMs:
+<ul>
+<li>Rebuilt the evolutionary strategy harness used to optimize <a href="https://openai.com/index/jalapeno-first-results/">Jalapeño</a> and decisively win <a href="https://x.com/FakePsyho/status/2075291659814781370">AtCoder World Tour Finals 2026 (Algorithm)</a>.</li>
+<li>Built RTL (Verilog) PPA optimization environments, used to RL-train GPT-6+ Astra&rsquo;s <a href="https://openai.com/index/advancing-chip-design-with-our-models/">chip design abilities</a>.</li>
+</ul>
+</li>
+</ul>
+</div>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <div>
+          <span class="entry-title">Staff Software Engineer</span>,
+          Google Brain + Google DeepMind<span class="muted"> · California</span>
+        </div>
+        <div class="entry-when">Jan 2022 – Mar 2024</div>
+      </div>
+      <div class="entry-body"><p>Brain Sequin (now GDM Alchemy) team.</p>
+<ul>
+<li>Focused on protein understanding and optimization under uncertainty.</li>
+<li>Multi-stage peptide library design, co-optimizing cell permeability and protein binding.</li>
+<li>LLM models for protein function annotation and target-conditional optimization.</li>
+</ul>
+</div>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <div>
+          <span class="entry-title">Staff Software Engineer</span>,
+          Google Brain<span class="muted"> · California</span>
+        </div>
+        <div class="entry-when">Apr 2017 – Dec 2021</div>
+      </div>
+      <div class="entry-body"><p>Co-TLM of the <a href="https://www.tensorflow.org/agents">TF-Agents</a> team (2018 - 2021).</p>
+<p>TLM of the Brain Learned Systems Team (2017 - 2022).  Clients include Spanner,
+Compiler, and Cloud infrastructure teams.</p>
+<ul>
+<li>Built smarter query optimizers, cache eviction algorithms, inlining
+and register allocation passes.</li>
+<li>Grew the Learned Systems team from 1 to 7 researchers and engineers.</li>
+<li>Aligned engagements between Brain, Technical Infrastructure, and Cloud orgs.</li>
+<li>Set research direction for systems and ML engineers.</li>
+</ul>
+</div>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <div>
+          <span class="entry-title">Senior Software Engineer</span>,
+          Google Brain<span class="muted"> · California</span>
+        </div>
+        <div class="entry-when">Oct 2015 – Mar 2017</div>
+      </div>
+      <div class="entry-body"><p>SWE on Brain Applied Machine Intelligence team.</p>
+<ul>
+<li>Core TensorFlow maintainer.</li>
+<li>Developed interfaces and support for sparse and sequential input,
+debugged graph control flow, implemented CPU and GPU kernels; whatever needed
+doing.</li>
+<li>Founding SWE / API designer of TF Distributions
+(now <a href="https://www.tensorflow.org/probability">Tensorflow Probability</a>).</li>
+</ul>
+</div>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <div>
+          <span class="entry-title">Software Engineer</span>,
+          Google Research<span class="muted"> · California</span>
+        </div>
+        <div class="entry-when">Apr 2014 – Sep 2015</div>
+      </div>
+      <div class="entry-body">Hacked on DistBelief, helped opensource TensorFlow.</div>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <div>
+          <span class="entry-title">Software Engineer</span>,
+          Lifecode, Inc.<span class="muted"> · California</span>
+        </div>
+        <div class="entry-when">Mar 2013 – Mar 2014</div>
+      </div>
+      <div class="entry-body">Built supervised learning ML pipelines for clinical diagnosis of rare diseases from NGS assays.</div>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <div>
+          <span class="entry-title">Senior Data Scientist</span>,
+          The Climate Corporation<span class="muted"> · California</span>
+        </div>
+        <div class="entry-when">Jul 2011 – Mar 2013</div>
+      </div>
+      <div class="entry-body"><p>I worked on two teams:</p>
+<ul>
+<li>Computational Climatology: Statistical weather forecasting in the
+short-to-medium-term scale (2 weeks-2 years) using a combination of
+techniques from climatology, machine learning/statistics, and spatiotemporal
+signal processing.</li>
+<li>Computational Agronomy: Analyzed, assimilated, and reconciled remotely
+sensed weather and agricultural data.  Built growth forecasts for
+corn, sorghum, soy, and winter wheat.</li>
+</ul>
+</div>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <div>
+          <span class="entry-title">Research Intern</span>,
+          Siemens Corporate Research<span class="muted"> · Princeton, NJ</span>
+        </div>
+        <div class="entry-when">May 2008 – Aug 2008</div>
+      </div>
+      <div class="entry-body"><p>Focused on applications of Compressive Sensing to inverse problems in
+medical imaging.</p>
+<ul>
+<li>Developed CS-based estimator for Computational Tomography with Sinogram Occlusion.</li>
+<li>Developed a novel CS-based reconstruction technique for Ultrasound tomography.</li>
+</ul>
+</div>
+    </div>
+  </section>
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <div><span class="entry-title">PhD in Electrical Engineering</span>, Princeton University</div>
+        <div class="entry-when">2011</div>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="entry-head">
+        <div><span class="entry-title">BSc in Electrical, Computer, and Systems Engineering</span>, Rensselaer Polytechnic Institute</div>
+        <div class="entry-when">2005</div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h2>Projects</h2>
+    <ul class="projects">
+      <li>
+        <span class="name"><a href="https://github.com/google/ml-compiler-opt">MLGO</a></span>
+        — MLGO is a framework for integrating ML techniques systematically in LLVM. It replaces human-crafted optimization heuristics in LLVM with machine learned models. <a class="url nowrap" href="https://github.com/google/ml-compiler-opt">github.com/google/ml-compiler-opt</a>
+      </li>
+      <li>
+        <span class="name"><a href="https://www.uniprot.org/help/ProtNLM">ProtNLM</a></span>
+        — ProtNLM is a new method used by UniProt to automatically annotate uncharacterized protein sequences. This method works by predicting a short textual description for proteins based solely on their amino acid sequence, using a sequence-to-sequence model. <a class="url nowrap" href="https://www.uniprot.org/help/ProtNLM">uniprot.org/help/ProtNLM</a>
+      </li>
+      <li>
+        <span class="name"><a href="https://github.com/deepmind/reverb">Reverb</a></span>
+        — Reverb is an efficient and easy-to-use data storage and transport system designed for machine learning research. Reverb is primarily used as an experience replay system for distributed reinforcement learning algorithms but the system also supports multiple data structure representations such as FIFO, LIFO, and priority queues. <a class="url nowrap" href="https://github.com/deepmind/reverb">github.com/deepmind/reverb</a>
+      </li>
+      <li>
+        <span class="name"><a href="https://github.com/ebrevdo/synchrosqueezing">Synchrosqueezing Toolbox (MATLAB)</a></span>
+        — This toolbox implements several time-frequency and time-scale analysis methods, including the Forward/Inverse Discretized CWT, and CWT-based Synchrosqueezing. <a class="url nowrap" href="https://github.com/ebrevdo/synchrosqueezing">github.com/ebrevdo/synchrosqueezing</a>
+      </li>
+      <li>
+        <span class="name"><a href="https://www.tensorflow.org">TensorFlow</a></span>
+        — TensorFlow is an end-to-end open source platform for machine learning. <a class="url nowrap" href="https://www.tensorflow.org">tensorflow.org</a>
+      </li>
+      <li>
+        <span class="name"><a href="https://github.com/ebrevdo/msgspec-serde">msgspec-serde</a></span>
+        — Fast Python serialization for msgspec and NumPy, supporting JSON, MessagePack, and FlatBuffers. Generates typed models and read-only views from FlatBuffers schemas. <a class="url nowrap" href="https://github.com/ebrevdo/msgspec-serde">github.com/ebrevdo/msgspec-serde</a>
+      </li>
+      <li>
+        <span class="name"><a href="https://www.tensorflow.org/probability">TensorFlow Probability</a></span>
+        — A library for probabilistic reasoning and statistical analysis. <a class="url nowrap" href="https://www.tensorflow.org/probability">tensorflow.org/probability</a>
+      </li>
+      <li>
+        <span class="name"><a href="https://www.tensorflow.org/agents">TF Agents</a></span>
+        — A reliable, scalable and easy to use TensorFlow library for Contextual Bandits and Reinforcement Learning. <a class="url nowrap" href="https://www.tensorflow.org/agents">tensorflow.org/agents</a>
+      </li>
+    </ul>
+  </section>
+  <section>
+    <h2>Publications</h2>
+    <ol class="pubs">
+      <li>
+        <div class="pub-title"><a href="https://doi.org/10.48550/arXiv.2508.10925">gpt-oss-120b &amp; gpt-oss-20b Model Card</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">OpenAI</span>.
+          <em>arXiv</em>, 2025.
+          <span class="pub-links"><a href="https://arxiv.org/pdf/2508.10925">PDF</a><a href="https://arxiv.org/abs/2508.10925">arXiv</a></span>
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="https://doi.org/10.48550/arXiv.2410.21276">GPT-4o System Card</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">OpenAI</span>.
+          <em>arXiv</em>, 2024.
+          <span class="pub-links"><a href="https://arxiv.org/pdf/2410.21276">PDF</a><a href="https://arxiv.org/abs/2410.21276">arXiv</a></span>
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="https://doi.org/10.1145/3640537.3641580">The Next 700 ML-Enabled Compiler Optimizations</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">S. VenkataKeerthy, Siddharth Jain, Umesh Kalvakuntla, Pranav Sai Gorantla, Rajiv Shailesh Chitale, <span class="me">Eugene Brevdo</span>, Albert Cohen, Mircea Trofin, Ramakrishna Upadrasta</span>.
+          <em>Proceedings of the 33rd ACM SIGPLAN International Conference on Compiler Construction (CC 2024), pp. 238–249</em>, 2024.
+          <span class="pub-links"><a href="https://arxiv.org/pdf/2311.10800">PDF</a></span>
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="https://doi.org/10.1145/3588963">Kepler: Robust Learning for Parametric Query Optimization</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">Lyric Doshi, Vincent Zhuang, Gaurav Jain, Ryan Marcus, Haoyu Huang, Deniz Altinbüken, <span class="me">Eugene Brevdo</span>, Campbell Fraser</span>.
+          <em>Proc. ACM Manag. Data</em>, 2023.
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="https://www.usenix.org/conference/nsdi23/presentation/song-zhenyu">HALP: Heuristic Aided Learned Preference Eviction Policy for YouTube Content Delivery Network</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">Zhenyu Song, Kevin Chen, Nuikhil Sarda, Deniz Altinbüken, <span class="me">Eugene Brevdo</span>, Jimmy Coleman, Xiao Ju, Pawel Jurczyk, Richard Schooler, Ramki Gummadi</span>.
+          <em>20th USENIX Symposium on Networked Systems Design and Implementation, NSDI 2023, Boston, MA, April 17-19, 2023</em>, 2023.
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="https://storage.googleapis.com/brain-genomics-public/research/proteins/protnlm/uniprot_2022_04/protnlm_preprint_draft.pdf">ProtNLM: Model-based Natural Language Protein Annotation</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">Andreea Gane, Maxwell L Bileschi, David Dohan, Elena Speretta, Amélie Héliou, Laetitia Meng-Papaxanthos, Hermann Zellner, <span class="me">Eugene Brevdo</span>, Ankur Parikh, Maria J Martin, Sandra Orchard, Lucy J Colwell</span>.
+          Preprint, 2022.
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="https://proceedings.mlr.press/v188/miao22a.html">Differentiable Architecture Search for Reinforcement Learning</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">Yingjie Miao, Xingyou Song, John D. Co-Reyes, Daiyi Peng, Summer Yue, <span class="me">Eugene Brevdo</span>, Aleksandra Faust</span>.
+          <em>International Conference on Automated Machine Learning, AutoML 2022, 25-27 July 2022, Johns Hopkins University, Baltimore, MD, USA</em>, 2022.
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="https://mlsys.org/virtual/2022/oral/2160">A Transferable Approach for Partitioning Machine Learning Models on Multi-Chip-Modules</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">Xinfeng Xie, Prakash Prabhu, Ulysse Beaugnon, Phitchaya Mangpo Phothilimthana, Sudip Roy, Azalia Mirhoseini, <span class="me">Eugene Brevdo</span>, James Laudon, Yanqi Zhou</span>.
+          <em>Proceedings of Machine Learning and Systems 2022, MLSys 2022, Santa Clara, CA, USA, August 29 - September 1, 2022</em>, 2022.
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="https://arxiv.org/abs/2102.04736">Reverb: A Framework For Experience Replay</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">Albin Cassirer, Gabriel Barth-Maron, <span class="me">Eugene Brevdo</span>, Sabela Ramos, Toby Boyd, Thibault Sottiaux, Manuel Kroiss</span>.
+          <em>CoRR</em>, 2021.
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="https://arxiv.org/abs/2101.04808">MLGO: a Machine Learning Guided Compiler Optimizations Framework</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">Mircea Trofin, Yundi Qian, <span class="me">Eugene Brevdo</span>, Zinan Lin, Krzysztof Choromanski, David Li</span>.
+          <em>CoRR</em>, 2021.
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="https://aclanthology.org/W18-1819/">Tensor2Tensor for Neural Machine Translation</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">Ashish Vaswani, Samy Bengio, <span class="me">Eugene Brevdo</span>, François Chollet, Aidan N. Gomez, Stephan Gouws, Llion Jones, Lukasz Kaiser, Nal Kalchbrenner, Niki Parmar, Ryan Sepassi, Noam Shazeer, Jakob Uszkoreit</span>.
+          <em>Proceedings of the 13th Conference of the Association for Machine Translation in the Americas, AMTA 2018, Boston, MA, USA, March 17-21, 2018 - Volume 1: Research Papers</em>, 2018.
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="https://doi.org/10.1145/3190508.3190551">Dynamic control flow in large-scale machine learning</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">Yuan Yu, Martín Abadi, Paul Barham, <span class="me">Eugene Brevdo</span>, Mike Burrows, Andy Davis, Jeff Dean, Sanjay Ghemawat, Tim Harley, Peter Hawkins, Michael Isard, Manjunath Kudlur, Rajat Monga, Derek Gordon Murray, Xiaoqiang Zheng</span>.
+          <em>Proceedings of the Thirteenth EuroSys Conference, EuroSys 2018, Porto, Portugal, April 23-26, 2018</em>, 2018.
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="http://arxiv.org/abs/1711.10604">TensorFlow Distributions</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">Joshua V. Dillon, Ian Langmore, Dustin Tran, <span class="me">Eugene Brevdo</span>, Srinivas Vasudevan, Dave Moore, Brian Patton, Alex Alemi, Matthew D. Hoffman, Rif A. Saurous</span>.
+          <em>CoRR</em>, 2017.
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="https://openreview.net/forum?id=Hy6b4Pqee">Deep Probabilistic Programming</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">Dustin Tran, Matthew D. Hoffman, Rif A. Saurous, <span class="me">Eugene Brevdo</span>, Kevin Murphy, David M. Blei</span>.
+          <em>5th International Conference on Learning Representations, ICLR 2017, Toulon, France, April 24-26, 2017, Conference Track Proceedings</em>, 2017.
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="http://arxiv.org/abs/1603.04467">TensorFlow: Large-Scale Machine Learning on Heterogeneous Distributed Systems</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">Martín Abadi, Ashish Agarwal, Paul Barham, <span class="me">Eugene Brevdo</span>, Zhifeng Chen, Craig Citro, Gregory S. Corrado, Andy Davis, Jeffrey Dean, Matthieu Devin, Sanjay Ghemawat, Ian J. Goodfellow, Andrew Harp, Geoffrey Irving, Michael Isard, Yangqing Jia, Rafal Józefowicz, Lukasz Kaiser, Manjunath Kudlur, Josh Levenberg, Dan Mané, Rajat Monga, Sherry Moore, Derek Gordon Murray, Chris Olah, Mike Schuster, Jonathon Shlens, Benoit Steiner, Ilya Sutskever, Kunal Talwar, Paul A. Tucker, Vincent Vanhoucke, Vijay Vasudevan, Fernanda B. Viégas, Oriol Vinyals, Pete Warden, Martin Wattenberg, Martin Wicke, Yuan Yu, Xiaoqiang Zheng</span>.
+          <em>CoRR</em>, 2016.
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="https://doi.org/10.1016/j.sigpro.2012.11.029">The Synchrosqueezing algorithm for time-varying spectral analysis: Robustness properties and new paleoclimate applications</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">Gaurav Thakur, <span class="me">Eugene Brevdo</span>, Neven S. Fuckar, Hau-Tieng Wu</span>.
+          <em>Signal Process.</em> 2013.
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/7077807/">Stylistic analysis of paintings using wavelets and machine learning</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">Sina Jafarpour, Gungor Polatkan, <span class="me">Eugene Brevdo</span>, Shannon M. Hughes, Andrei Brasoveanu, Ingrid Daubechies</span>.
+          <em>17th European Signal Processing Conference, EUSIPCO 2009, Glasgow, Scotland, UK, August 24-28, 2009</em>, 2009.
+        </div>
+      </li>
+      <li>
+        <div class="pub-title"><a href="https://doi.org/10.1109/MSP.2008.923513">Image processing for artist identification</a></div>
+        <div class="pub-meta">
+          <span class="pub-authors">C. Richard Johnson Jr., Ella Hendriks, Igor J. Berezhnoy, <span class="me">Eugene Brevdo</span>, Shannon M. Hughes, Ingrid Daubechies, Jia Li, Eric O. Postma, James Z. Wang</span>.
+          <em>IEEE Signal Process. Mag.</em> 2008.
+        </div>
+      </li>
+    </ol>
+  </section>
+</body>
+</html>
